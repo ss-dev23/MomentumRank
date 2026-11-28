@@ -1,0 +1,8 @@
+pandas>=2.1
+numpy>=1.26
+yfinance>=0.2.40
+PyYAML>=6.0
+matplotlib>=3.8
+plotly>=5.18
+pytest>=8.0
+jupyter>=1.0

@@ -1,0 +1,6 @@
+{
+  "name": "MomentumRank",
+  "description": "A cross-sectional momentum strategy backtester for liquid U.S. equities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
